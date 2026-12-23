@@ -1,0 +1,30 @@
+/* ===================================================================
+ * teacher-eval.css  「教学常规 / 教学成效」评分页共用样式
+ * =================================================================== */
+/* 评分页与主系统一致：外层整页不滚，只有表格卡片内部滚动。
+   toolbar / 底栏作为 panel 的 flex 子项固定，不允许被压缩或跟着表格滚走。 */
+.is-fill > .panel.is-fill > .panel-toolbar,
+.is-fill > .panel.is-fill > .te-foot { flex-shrink: 0; }
+
+.te-table th { vertical-align: bottom; white-space: nowrap; }
+.te-table td { vertical-align: middle; }
+.te-max { font-size: 11px; font-weight: 400; color: var(--ds-text-3, #8c8c8c); }
+.te-input { width: 74px; text-align: center; padding: 2px 6px; }
+.te-remark { min-width: 110px; padding: 2px 8px; }
+.te-name { font-weight: 600; }
+.te-post { font-size: 11px; color: var(--ds-text-3, #8c8c8c); line-height: 1.4; margin-top: 1px; }
+.te-mono { font-variant-numeric: tabular-nums; }
+.te-total { font-weight: 700; }
+.te-lv-high { color: var(--ds-warn, #a8071a); font-weight: 700; }
+.te-lv-mid { color: var(--ds-info, #0958d9); font-weight: 600; }
+.te-lv-pass { color: var(--ds-ok, #237804); }
+.te-lv-low { color: var(--ds-danger, #cf1322); font-weight: 700; }
+
+.te-foot {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 8px 4px 2px;
+}
+.te-dirty { font-size: 12.5px; color: var(--ds-text-3, #8c8c8c); }
+.te-dirty.is-on { color: var(--ds-warn, #d46b08); font-weight: 600; }

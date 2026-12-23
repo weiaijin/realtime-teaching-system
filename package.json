@@ -1,0 +1,11 @@
+{
+  "name": "realtime-teaching-system",
+  "version": "1.0.0",
+  "description": "实时教学运行管理系统 - 独立桌面版",
+  "main": "electron/main.js",
+  "private": true,
+  "author": "榮玲康胶队中小学",
+  "scripts": {
+    "dist": "electron-builder --config electron/electron-builder.json"
+  }
+}

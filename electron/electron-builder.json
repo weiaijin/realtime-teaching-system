@@ -1,0 +1,41 @@
+{
+  "appId": "com.school.realtime",
+  "productName": "实时教学运行管理系统",
+  "electronVersion": "28.3.3",
+  "extraMetadata": {
+    "name": "realtime-teaching-system",
+    "version": "1.0.0",
+    "main": "electron/main.js"
+  },
+  "directories": {
+    "output": "E:/7 实时教学运行/electron/dist-build-20261215"
+  },
+  "files": [
+    "index.html",
+    "实时教学.ico",
+    "实时教学.png",
+    "pages/**/*",
+    "assets/**/*",
+    "tupian/**/*",
+    "!首页图片/**/*",
+    "electron/main.js",
+    "electron/preload.js",
+    "electron/photo-thumb.js",
+    "!electron/node_modules/**",
+    "!electron/dist-electron/**",
+    "!tools/**",
+    "!**/*.bak",
+    "!**/*.bak-*"
+  ],
+  "win": {
+    "target": [{ "target": "nsis", "arch": ["x64"] }],
+    "icon": "实时教学.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "实时教学运行管理系统"
+  }
+}
